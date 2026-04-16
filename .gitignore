@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# next.js
+.next/
+out/
+
+# engine build
+engine/dist/
+
+# reference SDK (has its own git repo)
+pacifica-sdk/
+
+# misc
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+*.log
+.claude/
+.vercel
+
+# Internal docs (not for public repo)
+CLAUDE.md
+COLOSSEUM_BLUEPRINT.md
+PROTOCOL.md
+DEVELOPMENT_LAYERS.md
+COMMITS.md
+iteration/
+frontend_inspiration_bookmarks.html
